@@ -1,0 +1,92 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'helvetica neue';
+}
+html,
+body {
+ height: 100%;
+ width: 100%;
+}
+body{
+    padding: 20px;
+}
+
+.container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+}
+#box1{
+    padding: 20px;
+    height: 100%;
+    width: 60%;
+    background-color: rgb(252, 198, 5);
+    overflow: hidden;
+}
+#box2{
+    height: 100%;
+    width: 40%;
+    background-color: rgb(232, 217, 162);
+    
+}
+img{
+    position: absolute;
+    height: 400px;
+    left: 50%;
+    top: 50%;
+    transform: translate(0%,-50%);
+}
+h2{
+    color: blue;
+    top: 50px;
+    left: 50px;
+    position: absolute;
+}
+
+#pokemon img{
+    position: absolute;
+    height: 90px;
+    left: 50px;
+    top: 70px;
+}
+#b1{
+    position: absolute;
+    height: 50%;
+    width: 60%;
+    /* background: red; */
+    top: 35%;
+}
+#box1 h1{
+    letter-spacing: 3px;
+    font-size: 110px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    position: absolute;
+    left: 50px;
+}
+p{
+    color: rgb(82, 79, 79);
+    left: 50px;
+    position: absolute;
+    top: 40%;
+}
+h5{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 50px;
+    letter-spacing: 7px;
+}
+svg{
+    height: 40px;
+    position: absolute;
+    right: 50px;
+    top: 40px;
+}
+#pokeball img{
+    height: 30%;
+    position: absolute;
+    top: 94%;
+    left: 50px;
+}
